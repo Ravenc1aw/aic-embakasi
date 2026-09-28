@@ -22,7 +22,7 @@ export default function Hero() {
           </p>
           <div className="hero__ctas">
             <Button variant="gold" to="/activities" className="btn--hero">
-              Activities
+              Events
             </Button>
             <Button
               variant="youtube"
