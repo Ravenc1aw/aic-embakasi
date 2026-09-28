@@ -5,10 +5,11 @@ import Button from './Button'
 import { ChurchIcon, MenuIcon } from './icons/Icons'
 
 const NAV = [
-  { label: 'Home', path: '/home' },
+  { label: 'Home', path: '/' },
   { label: 'About', path: '/about' },
   { label: 'Ministries', path: '/ministries' },
   { label: 'Events', path: '/activities' },
+  { label: 'Contact us', path: '/contact' },
 ]
 
 export default function Header() {
@@ -20,7 +21,7 @@ export default function Header() {
     <header className="site-header">
       <Container>
         <div className="nav-row">
-          <Link to="/home" className="brand">
+          <Link to="/" className="brand">
             <div className="brand-mark">
               <ChurchIcon stroke="#F6F2E7" />
             </div>
@@ -35,7 +36,7 @@ export default function Header() {
           </button>
 
           <nav className="nav-links">
-            {NAV.map(item => (
+            {NAV.filter(item => item.label !== 'Contact us').map(item => (
               <button
                 key={item.path}
                 onClick={() => navigate(item.path)}
