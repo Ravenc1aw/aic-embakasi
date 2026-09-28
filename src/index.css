@@ -34,6 +34,7 @@ body {
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
+  overflow-wrap: break-word;
 }
 
 h1, h2, h3 {
@@ -63,7 +64,6 @@ button { -webkit-tap-highlight-color: transparent; }
 .section { padding: 56px 0; }
 @media (min-width: 640px) { .section { padding: 76px 0; } }
 .section--alt { background: var(--cream-alt); }
-.section--flush-top { padding-top: 0; }
 
 .app-shell {
   display: flex;
@@ -96,13 +96,6 @@ button { -webkit-tap-highlight-color: transparent; }
 
 .btn--gold { background: var(--gold); color: var(--primary-deep); }
 .btn--gold:hover { background: var(--gold-deep); }
-
-.btn--outline {
-  background: transparent;
-  border-color: var(--primary);
-  color: var(--primary);
-}
-.btn--outline:hover { background: rgba(59,110,165,0.05); }
 
 .btn--ghost-light {
   background: rgba(255,255,255,0.1);
