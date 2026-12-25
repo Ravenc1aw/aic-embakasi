@@ -18,7 +18,7 @@ export default function Home() {
         <Container>
           <SectionHeading
             eyebrow="EVENTS"
-            title="Events at AIC Embakasi"
+            title="Events at Village Church"
             subtitle="From weddings to youth camps, from conferences to community outreach — here are the kinds of events our church family hosts throughout the year."
             right={<Link to="/activities" className="link-arrow">All events →</Link>}
           />
