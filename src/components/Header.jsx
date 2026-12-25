@@ -26,8 +26,8 @@ export default function Header() {
               <ChurchIcon stroke="#F6F2E7" />
             </div>
             <div>
-              <div className="brand-name">AIC Embakasi Village</div>
-              <div className="brand-sub">AFRICAN INLAND CHURCH</div>
+              <div className="brand-name">Village Church</div>
+              <div className="brand-sub">VILLAGE CHURCH</div>
             </div>
           </Link>
 
