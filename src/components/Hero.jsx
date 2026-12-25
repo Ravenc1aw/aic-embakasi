@@ -18,7 +18,7 @@ export default function Hero() {
             Gathering in Faith. Growing in Grace.
           </h1>
           <p className="hero__subtitle">
-            AIC Embakasi is a vibrant community rooted in faith, Hope, and Love. Join us this Sunday as we worship, learn, and walk together.
+            Village Church is a vibrant community rooted in faith, Hope, and Love. Join us this Sunday as we worship, learn, and walk together.
           </p>
           <div className="hero__ctas">
             <Button variant="gold" to="/activities" className="btn--hero">
